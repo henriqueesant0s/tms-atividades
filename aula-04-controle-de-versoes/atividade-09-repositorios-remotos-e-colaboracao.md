@@ -38,14 +38,6 @@ Depois de receber alterações de outra pessoa, `git fetch origin` atualiza as r
 
 Nos exercícios em duas cópias locais, a segunda cópia pode ser representada por um clone do mesmo GitHub remoto. Cada cópia registra uma alteração em README, envia por `push` e a outra atualiza com `pull`. Para o branch remoto, publico `dev1` com `git push -u origin dev1`; a opção `-u` configura o upstream e permite usar `git pull`/`git push` sem repetir o nome remoto. Em `fixes`, faço commit separado e integro a atualização recebida, comparando os três estados (clone A, remoto e clone B).
 
-### Práticas complementares dos slides
-
-- **Stash:** `git stash push -m "trabalho em andamento"`; o diretório fica limpo para corrigir o bug; depois `git stash apply --index` restaura mudanças staged e unstaged; `git stash drop` remove a entrada já recuperada.
-- **Detached HEAD:** `git switch --detach <sha-do-commit-A>` permite inspecionar um commit antigo. Para preservá-lo em branch, executar `git switch -c the-beginning`; a referência passa a acompanhar esse commit.
-- **Reset:** `git reset --soft HEAD~1` move HEAD e mantém mudanças staged; `--mixed` (padrão) também limpa o índice; `--hard` reescreve índice e diretório de trabalho e descarta alterações, portanto usar somente em cópia descartável. `git revert <sha>` cria um commit compensatório e mantém o histórico.
-- **Squashing:** `git rebase -i HEAD~5`, marcar os commits posteriores como `squash`/`fixup`, escrever uma mensagem única; corrigir o arquivo e `git commit --amend` se o commit ainda for local. Depois de publicados, não reescrever sem coordenação.
-- **Basic revert:** reverter o último commit e depois um commit que introduziu um arquivo sensível remove seus efeitos do estado atual, mas o commit original e o arquivo continuam acessíveis no histórico. Para segredos reais, também é necessário revogar a credencial e seguir o procedimento de remoção do host; `revert` não apaga informação histórica.
-
 ### Cuidados
 
 - Não incluir senhas, tokens ou arquivos gerados no repositório.

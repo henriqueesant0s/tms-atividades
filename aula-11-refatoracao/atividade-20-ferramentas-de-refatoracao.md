@@ -1,4 +1,4 @@
-# Atividade 10.2 - Refatoração manual e assistida por IDE
+# Atividade 11.1 - Refatoração manual e assistida por IDE
 
 ## Proposta da atividade
 
