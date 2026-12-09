@@ -6,6 +6,19 @@ Explorar branches e comparar estratégias de integração, incluindo *fast-forwa
 
 ## Resolução
 
+### Seis katas de ramificação
+
+| Kata | Procedimento | Resultado esperado no histórico |
+|---|---|---|
+| Basic Branching | Criar `mybranch`, commitar `file1.txt`, voltar a `master` e commitar `file2.txt` | As referências apontam para commits diferentes; cada workspace mostra os arquivos do branch ativo |
+| Fast-forward | Criar `feature/uppercase`, alterar `greeting.txt`, commitar, voltar a `master` e mesclar | `master` avança para o commit da feature, sem commit de merge |
+| Three-way merge | Criar `greeting`, alterar greeting; em `master`, criar/commitar README; mesclar `greeting` | Os ramos divergiram e o merge usa o ancestral comum, criando commit que une as linhas |
+| Merge conflict | Mesclar `merge-conflict-branch1` em `master`, resolver ambos os trechos e commitar | `git status` lista conflito até o arquivo resolvido ser adicionado |
+| Merge mergesort | Mesclar `Mergesort-Impl` em `master` e combinar o código do algoritmo com a versão corrente | O conflito exige preservar a implementação e o restante do arquivo; concluir com add/commit |
+| Rebase | Reaplicar `uppercase` sobre `master`, depois mesclar em `master` | A feature recebe novos hashes numa linha linear; a integração final pode avançar sem merge commit |
+
+Comandos típicos para acompanhar cada etapa: `git branch -avv`, `git status -sb`, `git log --oneline --graph --all` e `git diff master..nome-do-ramo`. Os katas do material estão no repositório [eficode-academy/git-katas](https://github.com/eficode-academy/git-katas).
+
 ### Cenário de conflito
 
 1. Criar o ramo principal com `README.md` contendo instruções iniciais e registrar o commit.
