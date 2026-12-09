@@ -38,4 +38,4 @@ Repositório de atividades da disciplina, organizadas por aula.
 | 24/10/2026 | 10 - Refatoração | Atividade 10.1 - Code Smells e Detecção | Sinais de code smells, refatorações possíveis e ferramentas de análise. | [Registro](./aula-10-refatoracao/atividade-19-code-smells-e-deteccao.md) |
 | 09/12/2026 | 11 - Refatoração (Parte 2) | Atividade 11.1 - Ferramentas de Refatoração | Categorias de refatoração, comparação de IDEs e processo seguro. | [Registro](./aula-11-refatoracao/atividade-20-ferramentas-de-refatoracao.md) |
 
-> **Nota sobre datas:** as datas existentes foram mantidas como referências do diário. Elas foram aleatorizadas em uma etapa anterior e não comprovam a conclusão individual; por isso não devem ser usadas como data/hora de conclusão na autoavaliação. O histórico Git mostra o registro dos arquivos, não quando o estudante realizou cada tarefa.
+> **Nota:** as datas do índice são referências do diário; a data e hora de conclusão devem ser informadas separadamente na tabela de autoavaliação, com base no que foi realmente realizado.
