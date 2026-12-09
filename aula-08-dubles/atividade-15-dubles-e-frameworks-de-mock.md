@@ -20,9 +20,15 @@ Um teste unitário de pedido pode usar stub para fixar a disponibilidade do esto
 
 Ambos permitem criar mocks e configurar respostas/expectativas. Em EasyMock, o ciclo típico configura expectativas, entra em modo replay, executa o sistema e verifica as chamadas. Mockito permite configurar stubs com `when(...).thenReturn(...)` e verificar interações com `verify(...)`; também oferece captor de argumentos e suporte a anotações. Mock excessivo torna o teste frágil: preferir testar o resultado e reservar verificações de interação para efeitos externos importantes.
 
+Três exemplos executados com EasyMock no projeto são: (1) `andReturn(12).once()` verifica uma chamada de sorteio; (2) `andThrow(new IllegalStateException(...))` representa uma dependência indisponível; (3) `andStubReturn(2)` fornece a mesma resposta em chamadas repetidas. Em Mockito, os testes demonstram resposta fixa, `verify(..., times(2))` e `ArgumentCaptor` para inspecionar a lista de cartões anunciada. Os resultados do runner JUnit foram 43 aprovados, sem falhas nem erros.
+
 ## Conclusão
 
 Os dublês têm finalidades diferentes. A escolha do tipo deve refletir a necessidade do cenário e preservar foco no contrato que a classe precisa cumprir.
+
+## Implementação e saída
+
+Os testes executáveis estão em [`exemplos-java`](../exemplos-java/README.md), na classe `DublesTest`. As saídas dos exemplos são os valores/efeitos esperados (12, exceção `sorteio indisponível`, e duas chamadas com retorno 2); o relatório agregado está no Surefire após `mvn test`.
 
 ## Referências
 

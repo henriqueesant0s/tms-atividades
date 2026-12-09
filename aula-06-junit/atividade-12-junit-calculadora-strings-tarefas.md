@@ -41,6 +41,10 @@ Para strings, cobriria entrada vazia, nula (se permitida), caracteres acentuados
 
 Cada teste deve nomear o comportamento esperado e isolar uma regra. Casos inválidos e limites revelam defeitos que exemplos felizes não detectam.
 
+## Implementação e resultado
+
+As classes e testes estão em [`exemplos-java`](../exemplos-java/README.md). Foram executados casos de saudação, operações aritméticas e entradas inválidas, strings vazias/especiais/longas, tarefas duplicadas, conclusão, filtros, ordenação e persistência. A suíte JUnit passou: 43 testes, zero falhas e zero erros (inclui os demais exercícios das Aulas 07 a 09). O resultado detalhado é gerado pelo Maven Surefire em `target/surefire-reports/`.
+
 ## Referências
 
 - [JUnit 5 User Guide](https://docs.junit.org/5.13.4/user-guide/).

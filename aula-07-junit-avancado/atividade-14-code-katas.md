@@ -20,6 +20,8 @@ Modelaria cada jogada como enum e a regra em uma função pura: jogadas iguais e
 
 Os demais katas dos slides (Bingo, Relógio de Berlim e Back to the Checkout) também se beneficiam de decomposição em funções pequenas e testes de exemplos, limites e estado. Para o caixa, os testes devem verificar preço individual, quantidade promocional e mistura de produtos, sem codificar regras promocionais dentro da apresentação do resultado.
 
+As implementações de FizzBuzz, algarismos romanos, Pedra/Papel/Tesoura, relógio de Berlim e checkout estão na suíte [`exemplos-java`](../exemplos-java/README.md). O sexto kata, Bingo, é implementado separando cartão, sorteador e coordenador e está coberto na atividade seguinte. O relatório JUnit da execução registrou os casos aprovados.
+
 ## Conclusão
 
 Katas facilitam repetir o ciclo de hipótese, exemplo, implementação mínima e refatoração. Casos pequenos e explícitos ajudam a perceber quando uma mudança quebra uma regra anterior.

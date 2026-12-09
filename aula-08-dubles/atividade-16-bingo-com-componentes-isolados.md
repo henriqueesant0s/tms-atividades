@@ -24,6 +24,10 @@ Para testar `Bingo`, substituiria `Caller` por stub/mock de chamadas determinís
 
 Interfaces deixam explícitas as fronteiras entre componentes. Dublês controlam dependências não determinísticas e ajudam a verificar cada parte sem executar o jogo inteiro.
 
+## Implementação e resultado
+
+`Bingo`, `CartaoBingo` e as interfaces `Caller`, `Cartao` e `Anunciador` estão em [`exemplos-java`](../exemplos-java/README.md). O teste Mockito fixa a chamada do sorteador, confere que o número foi marcado no cartão e captura a lista anunciada; um teste separado usa cartão real com números determinísticos. Esses testes passaram junto com a suíte JUnit.
+
 ## Referências
 
 - [Mockito documentation](https://site.mockito.org/).

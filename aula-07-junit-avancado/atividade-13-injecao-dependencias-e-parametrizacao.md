@@ -33,9 +33,15 @@ As validações cobririam nome somente com letras e espaços; e-mail com uma par
 
 `@ValueSource` serve para muitos valores simples; `@EnumSource` percorre enumerações; `@CsvSource` deixa entrada e resultado lado a lado; `@CsvFileSource` é útil quando os dados tabulares crescem. Um teste parametrizado mantém uma única regra e varia os dados, mas muitos campos ou resultados obscuros reduzem a legibilidade. Hamcrest pode tornar relações compostas mais descritivas; deve ser usado quando melhora a leitura, não apenas para substituir toda asserção.
 
+No projeto, `@ValueSource` envia senhas incorretas; `@EnumSource` percorre `SHA_256`, `SHA_1` e `MD5`; `@CsvSource` e `@CsvFileSource` exercitam os algoritmos em dados em linha e em CSV externo. Exemplo Hamcrest executado: `assertThat(roman.paraRomano(4), is("IV"))`. O teste de limite usa um `Clock` controlável: três falhas são permitidas, a quarta lança `ExceededAttemptsException`, o usuário fica bloqueado por 60 segundos e, ao expirar o período, pode tentar novamente. As classes de teste também registram o nome e o número da repetição usando `TestInfo`, `TestReporter` e `RepetitionInfo`.
+
 ## Conclusão
 
 Injetar dependências torna tempo, hash e regras observáveis sob teste. A escolha da fonte parametrizada depende da complexidade e da manutenção dos dados de cada cenário.
+
+## Implementação e resultado
+
+O exercício Java e sua suíte executável estão em [`exemplos-java`](../exemplos-java/README.md). As três fontes de argumentos e o teste de exceção para algoritmo desconhecido foram executados na suíte de 43 testes, sem falhas.
 
 ## Referências
 

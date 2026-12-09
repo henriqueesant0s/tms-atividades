@@ -29,9 +29,15 @@ O modelo mínimo mantém voo, limite de assentos e passageiros. Regras testávei
 
 Para evitar escrever a implementação antes dos exemplos, cada regra deve seguir: (1) teste que reproduz um comportamento ausente, (2) implementação mínima, (3) execução de todos os testes, (4) refatoração de nomes e duplicação sem alterar os resultados.
 
+Exemplo concreto para capacidade do voo: vermelho - adicionar um passageiro a um voo com um assento após já ocupá-lo deve lançar `IllegalStateException`; verde - verificar `passageiros.size() < limite` antes da inclusão; refatorar - manter a validação de duplicidade e a capacidade em métodos curtos, preservando os dois testes. O teste do projeto também verifica que rejeição não altera a ocupação.
+
 ## Conclusão
 
 TDD transforma regras em exemplos verificáveis e oferece retorno rápido durante mudanças. A qualidade depende de bons casos e de um contrato explícito para situações inválidas.
+
+## Implementação e resultado
+
+Os testes de calculadora e `Voo` foram executados em [`exemplos-java`](../exemplos-java/README.md), junto com o restante da suíte: 43 aprovados, nenhuma falha e nenhum erro.
 
 ## Referências
 

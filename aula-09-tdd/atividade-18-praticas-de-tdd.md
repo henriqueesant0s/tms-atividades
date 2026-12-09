@@ -26,9 +26,15 @@ Testaria tabuleiro inicial, alternância, vitória por linha/coluna/diagonal, em
 
 Selecionaria FizzBuzz, algarismos romanos e jogo da velha para praticar TDD: cada requisito começa por um exemplo mínimo; depois entram limites e erros. Katas são exercícios de aprendizagem, então a solução deve priorizar ciclos e clareza antes de otimizações.
 
+As funcionalidades dos cinco exercícios práticos do slide estão implementadas em [`exemplos-java`](../exemplos-java/README.md): taxas de moeda são injetadas (não fixadas como cotação atual); nomes de moeda usam códigos ISO; algarismos romanos aceitam apenas formas canônicas de 1 a 3999; as conversões de comprimento/peso são feitas via unidade-base e as de temperatura respeitam deslocamento; o jogo da velha alterna X/O, detecta vitória/empate e rejeita casas ocupadas ou fora do tabuleiro. A suíte testa casos válidos, limites e entradas inválidas.
+
 ## Conclusão
 
 As regras com dependências externas (taxa de câmbio, relógio ou aleatoriedade) ficam previsíveis quando representadas por dependências injetadas. Os casos inválidos e de fronteira tornam o contrato explícito.
+
+## Implementação e resultado
+
+Os exercícios e os katas selecionados possuem implementação e testes JUnit no projeto [`exemplos-java`](../exemplos-java/README.md). Os 43 testes da suíte passaram, inclusive senha, conversores, jogo da velha, FizzBuzz, romanos e checkout.
 
 ## Referências
 

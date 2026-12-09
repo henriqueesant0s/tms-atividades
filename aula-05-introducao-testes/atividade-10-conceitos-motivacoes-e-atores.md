@@ -31,6 +31,14 @@ Testes dão evidência sobre comportamento, ajudam a localizar regressões e red
 
 Nas descrições de vagas consultadas em 09/12/2026, a posição **Junior QA Engineer (QA Server Department)** da Ajax Systems pede fundamentos de teste e ciclo de vida, documentação, REST API e bancos de dados; cita Postman, Swagger/OpenAPI, Git e Jenkins como diferenciais ou ferramentas de trabalho. A vaga **Middle Manual QA Backend** da mesma empresa acrescenta autonomia no teste de backend e trabalho com protocolos, gRPC e APIs. A posição **Senior QA Engineer** da Gauss Labs pede cinco ou mais anos de experiência, planejamento de estratégia e planos, definição de métricas, automação de regressão e colaboração entre equipes. As três vagas são em outros países e ilustram perfis, não o mercado brasileiro inteiro. As exigências variam por empresa e não há uma fronteira universal entre níveis.
 
+### Síntese dos vídeos indicados nos slides
+
+- **Meet Test Engineers at Google:** a apresentação da equipe destaca que engenharia de testes em escala envolve conhecer uma base de código grande, procurar pontos frágeis e criar maneiras deliberadas de encontrar problemas. Isso aproxima a função de engenharia e prevenção, não apenas da execução manual de casos.
+- **Jim Nicholson - Importance of Software Testing:** a mensagem central é tratar teste como parte importante do desenvolvimento para revelar riscos e comportamentos incorretos antes que atinjam usuários. O teste reduz incerteza, mas não promete ausência total de defeitos.
+- **Código Fonte TV - O que faz um analista de testes?** e **Como ser um Analista QA de Sucesso!:** os vídeos apresentam QA como trabalho de compreender requisitos, planejar e executar verificações, comunicar defeitos com clareza e colaborar com desenvolvimento. Conhecimento técnico, pensamento crítico e comunicação aparecem juntos.
+
+Em conjunto, os materiais mostram empresas integrando testes ao ciclo de engenharia, com automação e exploração de riscos. Espera-se de quem atua em QA que aprenda o domínio, priorize riscos, documente evidências reproduzíveis e trabalhe com a equipe. A tendência é maior participação de QA em automação, APIs, CI e prevenção, sem eliminar testes exploratórios e entendimento de negócio.
+
 ### Plano de teste resumido
 
 Para o cadastro de usuário, definiria objetivo e escopo, riscos (duplicidade, dados inválidos, exposição de senha), ambiente, dados, cenários positivos e negativos, responsáveis, critérios de entrada/saída e forma de registrar resultados. A execução deve relacionar cada caso ao requisito e incluir evidência suficiente para reprodução.
@@ -48,4 +56,6 @@ Testes ajudam a encontrar defeitos e avaliar riscos, enquanto qualidade é respo
 - D. G. Widder e C. Le Goues, [What is a "bug"?](https://arxiv.org/abs/2402.08165).
 - [Software Engineering at Google - Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html).
 - CrowdStrike: [Channel File 291 Incident RCA](https://www.crowdstrike.com/en-us/blog/channel-file-291-rca-available/).
+- Vídeo [Meet Test Engineers at Google](https://www.youtube.com/watch?v=C7OLZf5099Y).
+- Vídeos do [Código Fonte TV](https://www.youtube.com/@codigofontetv/search?query=analista%20QA) indicados pelos slides.
 - Vagas consultadas: Ajax Systems [Junior QA](https://jobs.lever.co/ajax/28fa5d04-1ac9-4ce3-bf5a-a1bd3c5cce05), [Middle QA](https://jobs.lever.co/ajax/a622b567-112e-4825-ba56-450a8c5d6788); Gauss Labs [Senior QA](https://jobs.lever.co/gausslabs/6f6280a6-99b9-461b-9eec-85866d3a40f6).
