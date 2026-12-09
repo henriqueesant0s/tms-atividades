@@ -1,0 +1,26 @@
+# Compilados Java e Maven/Gradle
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+.gradle/
+out/
+
+# IDEs (IntelliJ IDEA, Eclipse, VS Code)
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Arquivos temporários e de sistema operacional
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
