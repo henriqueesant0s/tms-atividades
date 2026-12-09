@@ -37,4 +37,3 @@ Repositório de atividades da disciplina, organizadas por aula.
 | 01/12/2026 | 09 - Estratégias e Boas Práticas (TDD) | Atividade 9.2 - Exercícios de TDD | Implementações de senha, conversores, jogo da velha e katas. | [Registro](./aula-09-tdd/atividade-18-praticas-de-tdd.md) · [Código/testes](./exemplos-java/README.md) |
 | 24/10/2026 | 10 - Refatoração | Atividade 10.1 - Code Smells e Detecção | Sinais de code smells, refatorações possíveis e ferramentas de análise. | [Registro](./aula-10-refatoracao/atividade-19-code-smells-e-deteccao.md) |
 | 09/12/2026 | 11 - Refatoração (Parte 2) | Atividade 11.1 - Ferramentas de Refatoração | Categorias de refatoração, comparação de IDEs e processo seguro. | [Registro](./aula-11-refatoracao/atividade-20-ferramentas-de-refatoracao.md) |
-
