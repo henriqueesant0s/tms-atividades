@@ -8,6 +8,7 @@ Repositório com minhas anotações, resoluções em Markdown e códigos de estu
 
 - [Autoavaliação](./AUTOAVALIACAO.md)
 - [Exemplos em Java e testes JUnit](./exemplos-java/README.md)
+- [Vídeo da apresentação](https://youtu.be/9nixwI8yrX8)
 
 ## Atividades por aula
 
